@@ -1,0 +1,3 @@
+Records 3292306
+Moves 12314212848 surviving 502392914 refinements 36200359724 requiring coverage 390257130
+Closure verified

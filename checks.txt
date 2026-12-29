@@ -1,0 +1,9 @@
+Records 6756 initial labelings 64
+Moves 4724800 surviving 561952 refinements 11887072 requiring coverage 842756
+Closure verified
+Records 8280 initial labelings 64
+Moves 4179904 surviving 671028 refinements 14872992 requiring coverage 1755760
+Closure verified
+Records 29181 initial labelings 125
+Moves 91720125 surviving 5940080 refinements 258164580 requiring coverage 19928055
+Closure verified

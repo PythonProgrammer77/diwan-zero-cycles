@@ -1,0 +1,2 @@
+9996 nodes 816587 branches 105916 label choices 27011 projections 5586 projected wins 2490 failed terminal tests 4 depth
+VERIFIED with 267 first-level branches

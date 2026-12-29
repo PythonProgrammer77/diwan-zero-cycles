@@ -1,0 +1,7 @@
+Verified records 64
+Extensions 4140
+Pair branches 94577
+Three-terminal branches 40
+Contradictions 108606
+Returns 2252
+Distinct projected records checked 499

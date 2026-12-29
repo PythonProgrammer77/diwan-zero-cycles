@@ -1,0 +1,7 @@
+0 1
+11 3
+222 140
+2233 8798
+3333 218
+33333 2880
+States 12040 moves 5254188 without immediate zero 517895 largest graph 13
