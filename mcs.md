@@ -8,7 +8,8 @@ A maximum cardinality search (MCS) chooses an unvisited vertex with the most vis
 $$
 d=\begin{cases}
 k+1 & 2\le k\le 6,\\
-2k-3 & k\ge 7.
+9 & k=7,\\
+2k-3 & k\ge 8.
 \end{cases}
 $$
 
@@ -26,7 +27,7 @@ $$ b'(x)=b(x)+{\bf1}_{x\sim v},\qquad b'(v)\le b'(x). $$
 Indeed $x$ was eligible when $v$ was chosen in the forward order.
 3. At the end $b(x)=d$ for every vertex.
 
-In particular the first built vertex has a neighbor to start the edge record. After that, all the moves use just the adjacencies to the tracked terminals, the weights and the inequality in item 2. Item 3 gives the final contradiction. Thus the order-three induction in **proof.md**, the certificate inductions in **extension.md** and **six.md** and the combined symbolic inductions in **evenbound.md** and **twoholes.md** apply verbatim for their respective values of $d$. For orders at least three the theorem includes the same computer checks as those papers.
+In particular the first built vertex has a neighbor to start the edge record. After that, all the moves use just the adjacencies to the tracked terminals, the weights and the inequality in item 2. Item 3 gives the final contradiction. Thus the order-three induction in **proof.md**, the certificate inductions in **extension.md**, **six.md** and **seven.md** and the combined symbolic inductions in **evenbound.md** and **twoholes.md** apply verbatim for their respective values of $d$. For orders at least three the theorem includes the same computer checks as those papers.
 
 For completeness, here is the order-two argument. Start with the first edge as above. Its endpoints have $b\le1$. Keep a simple path between two terminals with these bounds. Ignore a new vertex touching neither terminal, and if it touches just one, extend the path to it, replacing that terminal. The untouched terminal supplies the bound by item 2. Eventually a new vertex meets both ends, by item 3. This gives a cycle with three distinguished terminals of bounds at most two. If its weight is nonzero, some pair has two paths of different weights on the cycle. Indeed for any two terminals $x,y$, the sum of the weights of the two arcs, endpoints included, is the cycle weight plus $w(x)+w(y)$. Some two of the three vertex weights are equal. Keep this pair with both paths. As before, a single touch extends both paths and preserves their distinct weights and the bound two. A double touch must occur by item 3 and closes one of the two paths to a zero cycle. This proves the theorem.
 

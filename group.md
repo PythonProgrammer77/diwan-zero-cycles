@@ -1,6 +1,6 @@
 # Two ways to reduce the coefficient group for weighted cycles
 
-**PythonProgrammer77 with Codex.** Companion to the certificate notes for orders three through six. Throughout, $G$ is a nonempty finite simple graph, $A$ a finite abelian group of order $k$, $w$ its vertex labels and $e$ its edge labels in $A$. Write $\sigma(C)$ for the sum of all vertex and edge labels of a simple cycle $C$. We study the finite abelian variant of [A. A. Diwan, *Cycles of weight divisible by $k$*, Question 2](https://arxiv.org/abs/2407.01198). His Theorem 2 gives the minimum degree bound $2k-1$ for $k\ge2$. The proposed bound is $k+1$.
+**PythonProgrammer77 with Codex.** Companion to the certificate notes for orders three through seven. Throughout, $G$ is a nonempty finite simple graph, $A$ a finite abelian group of order $k$, $w$ its vertex labels and $e$ its edge labels in $A$. Write $\sigma(C)$ for the sum of all vertex and edge labels of a simple cycle $C$. We study the finite abelian variant of [A. A. Diwan, *Cycles of weight divisible by $k$*, Question 2](https://arxiv.org/abs/2407.01198). His Theorem 2 gives the minimum degree bound $2k-1$ for $k\ge2$. The proposed bound is $k+1$.
 
 ## 1. Descent through elementary abelian quotients
 
@@ -31,7 +31,7 @@ This is the smallest subgroup to which the theorem applies. For $h=1$, take $D=2
 
 **Corollary 2.** Minimum degree $k+1$ suffices whenever $h\le6$. This includes unrestricted vertex labels for $2\le|A|\le6$, constant vertex labels for elementary abelian 2-groups of arbitrary order, and labels constant in the binary component for
 $$A=(\mathbb Z/2)^m\times\mathbb Z/p,\qquad p\in\{3,5\}.$$
-It also includes $A=\mathbb Z/4\times(\mathbb Z/2)^m$ when all vertex differences are doubles, and $A=(\mathbb Z/2)^m$ when the vertex labels lie in an affine plane over the binary field or one of its affine subspaces. For $h\ge7$ we obtain $2k-2r+1$ by Diwan's theorem. The general bound in the companion note **evenbound.md** improves this to $2k-3r+1$. The path theorem in **twoholes.md** then improves it to $2k-4r+1$.
+It also includes $A=\mathbb Z/4\times(\mathbb Z/2)^m$ when all vertex differences are doubles, and $A=(\mathbb Z/2)^m$ when the vertex labels lie in an affine plane over the binary field or one of its affine subspaces. For $h\ge7$ we obtain $2k-2r+1$ by Diwan's theorem. The general bound in the companion note **evenbound.md** improves this to $2k-3r+1$. The path theorem in **twoholes.md** then improves it to $2k-4r+1$. For $h=7$ the bound in **seven.md** gives $8r+1$.
 
 **Reduction of the general problem.** Consider a counterexample of least group order. A quotient of order two cannot be constant on the vertex labels. Otherwise Theorem 1 applied to the kernel gives the desired cycle by minimality, using the forest observation for the trivial kernel. In addition we may choose one representative per coset of $2A$ used by the vertex labels. Choose each $t(x)$ to replace $w(x)$ by its representative, then subtract one of the representatives from all vertices, compensating on the edges. These operations preserve variation in every binary quotient. The resulting labels include zero, and any two that differ by a double are equal. When $k$ is odd, multiplication by two is bijective, so this leaves just edge labels.
 
