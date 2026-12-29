@@ -1,0 +1,13 @@
+Records 22700
+Moves 48200467 surviving 1083789 refinements 84612591 requiring coverage 605145
+Closure verified
+Records 179758
+Moves 517330779 surviving 9838505 refinements 992376581 requiring coverage 7270065
+Closure verified
+Records 479448
+Moves 2180183950 surviving 31062496 refinements 5222578660 requiring coverage 27222665
+Closure verified
+Triples 12005
+Records 523495
+Moves 1505723548 surviving 29847328 refinements 2935522966 requiring coverage 22431024
+Closure verified
